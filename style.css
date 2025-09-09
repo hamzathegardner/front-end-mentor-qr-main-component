@@ -1,3 +1,14 @@
+:root {
+  --color-white: hsl(0, 0%, 100%);
+  --color-light-grey: hsl(212, 45%, 89%);
+  --color-dark-grey: hsl(216, 15%, 48%);
+  --color-dark-blue: hsl(218, 44%, 22%);
+  --font-bold: 700;
+  --font-regular: 400;
+  --font-size-header: calc(calc(22 / 16) * 1rem);
+  --font-size-paragraph: calc (calc(15px / 16px) * 1rem);
+}
+
 html {
   box-sizing: border-box;
   font-family: "Outfit", sans-serif;
@@ -7,7 +18,7 @@ body {
   margin: 0;
   padding: 0;
   height: 100%;
-  background-color: hsl(212, 45%, 89%);
+  background-color: var(--color-light-grey);
 }
 .wrapper {
   display: flex;
@@ -24,6 +35,7 @@ main {
 }
 
 .attribution {
+  padding: 8px;
   font-size: 11px;
   text-align: center;
   height: 14px;
@@ -35,11 +47,12 @@ main {
   margin-bottom: -14px;
   border-radius: 20px;
   max-height: 500px;
-  width: 320px;
-  background-color: hsl(0, 0%, 100%);
+  max-width: 320px;
+  background-color: var(--color-white);
   padding: 16px 16px 40px 16px;
 }
 figure {
+  max-width: 288px;
   padding: 0;
   margin: 0;
 }
@@ -53,18 +66,26 @@ figcaption {
   text-align: center;
   padding-left: 16px;
   padding-right: 16px;
-  max-width: 256px;
+  max-width: 288px;
+  max-height: 131px;
   margin-left: auto;
   margin-right: auto;
 }
 header {
-  font-size: 22px;
+  font-size: var(--font-size-header);
   line-height: 120%;
-  font-weight: bold;
-  color: hsl(218, 44%, 22%);
+  font-weight: var(--font-bold);
+  color: var(--color-dark-blue);
+  max-width: 256px;
+  max-height: 52px;
 }
 p {
-  font-size: 15px;
+  margin: 0;
+  margin-top: 14px;
+  font-size: var(--font-size-paragraph);
+  font-weight: var(--font-regular);
   line-height: 140%;
-  color: hsl(216, 15%, 48%);
+  color: var(--color-dark-grey);
+  max-width: 256px;
+  max-height: 63px;
 }
